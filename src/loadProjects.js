@@ -40,8 +40,11 @@ window.onload = function () {
                     case "UWUVCI-Images":
                         descResponse = "Fixes an issue with a specific image in a repository for Wii U VC injections";
                         break;
+                    case "xc2-team-builder":
+                        descResponse = "Xenoblade 2 team builder, with updated dependencies and new blades"
+                        break;
                     case "danieljromero.com":
-                        i = 2;
+                        i = 2; // use line 2 of the README
                         break;
                     case "Archivist":
                         descResponse = "Software Engineering, Summer 2024. Final project, a video game completion log"
